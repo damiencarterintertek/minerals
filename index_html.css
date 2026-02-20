@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+a { color:#5D5D9E; } 
+a:visited { color:#5D5D9E; } 
+a:active { color:#5C615E; } 
+a:hover { color:#B2B3B4; } 
+		a.wsp5b3afa51{ color:#FFC700; text-decoration: none} 
+		a.wsp5b3afa51:visited{ color:#FFC700; text-decoration: none} 
+		a.wsp5b3afa51:active{ color:#FFC700; text-decoration: none} 
+		a.wsp5b3afa51:hover{ color:#FF8000; text-decoration: none} 
+body { background-color:#21201C; padding:0;  margin: 0; } 
+.textstyle1 { text-align:center; }
+#container_73cb5bf { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:150px; max-width:1200px; background:none;  }
+.textstyle2 { text-align:left; }
+#container_3bf7972b { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:461px; background-color:#21201C; background-image: url(rc_images/xrd_samples_crop_1200x265.jpg); background-position:top left; background-repeat:no-repeat;  }
+#container_3bf7972b_padding { margin: 20px 10px 20px 10px;display: block;  }
+#text_1c84632b { position:absolute; left:13%; top:60%; background:none;  }
+.textstyle3 { font-size:54pt; font-family:'Trebuchet MS', Helvetica, sans-serif; color:#FFFFFF; font-weight:bold;  }
+.textstyle4 { font-size:54pt; font-family:'Trebuchet MS', Helvetica, sans-serif; color:#FFC700; font-weight:bold;  }
+.textstyle5 { font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  }
+#container_3205b59a { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:150px; max-width:1200px; background-color:#21201C;  }
+#container_3205b59a_padding { margin: 20px; display: block;  }
+.textstyle6 { font-size:20pt; font-family:'Lucida Sans Unicode', 'Lucida Grande', sans-serif; color:#FFC700;  }
+.textstyle7 { font-size:12pt; font-family:'Lucida Sans Unicode', 'Lucida Grande', sans-serif; color:#FFA925;  }
+.ulstyle1 { margin:0; font-size: 18pt; color:#80FFFF;  }
+.textstyle8 { font-size:18pt; font-family:'Lucida Sans Unicode', 'Lucida Grande', sans-serif; color:#FFFFFF;  }
+.textstyle9 { font-size:20pt; font-family:'Lucida Sans Unicode', 'Lucida Grande', sans-serif; color:#FFA925;  }
+.textstyle10 { font-size:20pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  }
+@media only screen and (max-width: 890px)
+{
+		#text_1c84632b * span { font-size:30pt;  }
+}
+@media only screen and (max-width: 500px)
+{
+		#text_1c84632b * span { font-size:20pt;  }
+}
